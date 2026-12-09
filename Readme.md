@@ -1,6 +1,6 @@
-Project title - NAVIGATION
-Name - Sruthi Kartha
-Date - 10 December 2026
+Project title - NAVIGATION <br>
+Name - Sruthi Kartha <br>
+Date - 10 December 2026 <br>
 Neurosynth link - https://neurosynth.org/analyses/terms/navigation/
 
 ## Project Description
