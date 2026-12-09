@@ -7,9 +7,9 @@ Neurosynth link - https://neurosynth.org/analyses/terms/navigation/
 This project visualizes brain regions associated with navigation using data downloaded from Neurosynth. It combines a T1 anatomical image with a navigation uniformity map to create a statistical brain overlay. It also plots the positive association values in a histogram to summarize their distribution.
 
 ## Table of Contents
-Meta Analysis term: "Navigation"
-Anatomical data - "anatomical.nii"
-Functional data - "navigation_uniformity-test_z_FDR_0.01.nii"
+Meta Analysis term: "Navigation" <br>
+Anatomical data - "anatomical.nii" <br>
+Functional data - "navigation_uniformity-test_z_FDR_0.01.nii" <br>
 Notebook - "Homeassign.ipynb"
 
 
