@@ -14,10 +14,10 @@ Notebook - "Homeassign.ipynb"
 
 
 ## Python Packages Used
-os - Locates the working directory and builds file paths.
-matplotlib - Creates and customizes the histogram and brain plots.
-nibabel - Loads the brain images and converts it to numerical data.
-nilearn - Visualizes the functional brain map over the anatomical image.
-numpy - Supports numerical and array operations
+os - Locates the working directory and builds file paths. <br>
+matplotlib - Creates and customizes the histogram and brain plots. <br>
+nibabel - Loads the brain images and converts it to numerical data. <br>
+nilearn - Visualizes the functional brain map over the anatomical image. <br>
+numpy - Supports numerical and array operations <br>
 pandas - Imported for data handling in the notebook.
 
